@@ -43,3 +43,7 @@ git diff --stat main..nome-da-branch
 Isso mostra exatamente o que vai entrar na `main` antes do merge, permitindo revisar o conteúdo e a granularidade dos commits.
 
 Toda a convenção de branches e commits está detalhada no [WORKFLOW.md](./WORKFLOW.md).
+
+## Observação final
+
+Todo o processo de branching, merge, conflito e revert está registrado no histórico de commits (git log --graph).
