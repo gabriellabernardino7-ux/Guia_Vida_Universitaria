@@ -1,0 +1,9 @@
+# Downloads e arquivos gerados localmente
+downloads/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Dependências (caso o projeto passe a usar Node no futuro)
+node_modules/
